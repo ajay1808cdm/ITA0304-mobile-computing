@@ -1,7 +1,7 @@
 # ITA03 Mobile Computing Lab
 
-Student: IPS AJAY  
-Course: B.Tech Artificial Intelligence and Data Science  
+Student: AJAY  
+Course: B.Tech in information technology 
 Subject: ITA03 Mobile Computing  
 
 ## Overview
