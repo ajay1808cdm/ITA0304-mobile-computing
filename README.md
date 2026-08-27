@@ -1,6 +1,6 @@
 # ITA03 Mobile Computing Lab
 
-Student: Soumya S  
+Student: IPS AJAY  
 Course: B.Tech Artificial Intelligence and Data Science  
 Subject: ITA03 Mobile Computing  
 
